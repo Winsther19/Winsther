@@ -1,0 +1,2 @@
+# Winsther
+Servidor da galera
